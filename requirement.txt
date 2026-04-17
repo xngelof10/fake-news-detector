@@ -1,0 +1,13 @@
+flask
+googletrans==4.0.0-rc1
+beautifulsoup4
+requests
+pandas
+scikit-learn
+langdetectflask
+googletrans==4.0.0-rc1
+beautifulsoup4
+requests
+pandas
+scikit-learn
+langdetect
